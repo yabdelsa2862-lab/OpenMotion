@@ -1,0 +1,3 @@
+// Copy this file to Local.xcconfig (git-ignored) and edit.
+APP_BUNDLE_ID = com.example.openmotion
+DEVELOPMENT_TEAM = ABCDE12345

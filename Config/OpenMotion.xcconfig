@@ -1,0 +1,10 @@
+// Defaults for everyone who clones the project.
+// To build for your own phone, copy Local.xcconfig.example to Local.xcconfig (it is git-ignored) and fill it in.
+
+// Reverse-DNS id for the app. Pick your own: the watch app, screen-tracking and live-activity extensions are derived from it.
+APP_BUNDLE_ID = com.openmotion.app
+
+// Your Apple Developer Team ID (Xcode > Settings > Accounts, or developer.apple.com > Membership).
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
